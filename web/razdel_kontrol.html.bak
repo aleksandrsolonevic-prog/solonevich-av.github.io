@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЭУМК "Электронный офис"</title>
+    <script src="../script/script_glavn.js" async></script>
+	<script src="../script/vklad_acord_script.js" ></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<link rel="stylesheet" href="../css/tabs_acord.css">
+    <link rel="stylesheet" href="../css/teoretik.css">
+	 
+        
+    
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div >
+                        <img src="../Image/logo.png" height="65" ></i>
+                    </div>
+                    <div class="site-title">
+                        <h1>Электронный офис</h1>
+                        <p>Электронный УМК по учебному предмету</p>
+                    </div>
+                </div>
+                
+                <div class="nav-container">
+                    <button class="mobile-toggle" id="mobileToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item">
+                            <a href="../index.html" class="nav-link">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="documentation.html" class="nav-link">Документация</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link">Разделы ЭУМК <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="teoretic.html" class="nav-link">Теоретический раздел</a></li>
+                                <li><a href="praktic.html" class="nav-link">Практический раздел</a></li>
+                                <li><a href="razdel_kontrol.html" class="nav-link  active">Раздел контроля</a></li>
+                                <li><a href="vspomogat_razdel.html" class="nav-link">Вспомогательный раздел</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="kontakti.html" class="nav-link">Контакты</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    
+            
+           <!-->
+            <h2 class="sections-title">Раздел контроля</h2>
+            
+            <hr class="divider-50">
+			
+			
+			
+	<div class="container">
+        
+        <b><font size="+1" color="#1554ad">Материалы текущей аттестации</font></b><br><br>
+        
+		
+		
+		<div class="tabs-container">
+            <div class="tabs-header">
+                <div class="tab" data-tab="testi">Тестовые задания</div>
+                <div class="tab" data-tab="krossvord">Кроссворд</div>
+				<div class="tab active" data-tab="okr">ОКР</div>
+		    </div>
+            
+                        			
+			
+            <!-- Вкладка Тесты -->
+            <div class="tab-content" id="testi">
+                                
+                <ul class="content-list">
+				<div><b><font size="+1" color="#6897d9">Наименование тестовых заданий</font></b></div><br>
+                    <li class="content-item">
+                        <div class="item-header">Тестовое задание по теме раздела "Текстовый процессор MS Word 2010"</div>
+                        <div class="item-details">
+                            <div class="info-box">
+                                                               
+								
+								<center><iframe src="TESTI/index_word_test.html" width="100%" height="400px" ></iframe></center><br>
+								
+								<center>
+								<table border=0 width=650>
+								<td>
+								<center> <a href="https://onlinetestpad.com/cud6ksueu23ky" target=new> <img src="Image_testi/qr-code_word.png" width=170 title="Щелкните по изображению QR-кода для прохождения тестового задания на ПК  в режиме online"></a> </center>
+								</td>
+								
+								<td>
+								<center><h4>QR-код для прохождения тестового задания <br>"Текстовый редактор MS Word 2010" <br>в режиме online</h4></center>
+								</td>
+								
+								</table></center>
+								
+									
+                            </div>
+                        </div>
+                    </li>
+                    <li class="content-item">
+                        <div class="item-header">Тестовое задание по теме раздела "Табличный процессор MS Excel 2010"</div>
+                        <div class="item-details">
+                            <div class="info-box">
+                                
+								<center><iframe src="TESTI/index_excel_test.html" width="100%" height="400px"></iframe></center><br>
+								
+								<center>
+								<table border=0 width=650>
+								<td>
+								<center> <a href="https://onlinetestpad.com/vjppdvqekuqro" target=new> <img src="Image_testi/qr-code_excel.png" width=170 title="Щелкните по изображению QR-кода для прохождения тестового задания на ПК  в режиме online"></a> </center>
+								</td>
+								
+								<td>
+								<center><h4>QR-код для прохождения тестового задания <br>"Табличный процессор MS Excel 2010" <br>в режиме online</h4></center>
+								</td>
+								
+								</table></center>
+								
+									
+                            </div>
+                        </div>
+                    </li>
+                    <li class="content-item">
+                        <div class="item-header">Тестовое задание по теме раздела "Система управления базами данных MS Access 2010"
+</div>
+                        <div class="item-details">
+                            <div class="info-box">
+                                
+								<center><iframe src="TESTI/index_access_test.html" width="100%" height="400px"></iframe></center><br>
+								
+								<center>
+								<table border=0 width=650>
+								<td>
+								<center> <a href="https://onlinetestpad.com/tv5kagqhwwgg6" target=new> <img src="Image_testi/qr-code _access.png" width=170 title="Щелкните по изображению QR-кода для прохождения тестового задания на ПК  в режиме online"></a> </center>
+								</td>
+								
+								<td>
+								<center><h4>QR-код для прохождения тестового задания <br>"Система управления базами данных MS Access 2010"
+								<br>в режиме online</h4></center>
+								</td>
+								
+								</table></center>
+								
+	
+                            </div>
+                        </div>
+                    </li>
+					
+					<li class="content-item">
+                        <div class="item-header">Тестовое задание по теме раздела "Средство подготовки презентаций"</div>
+                        <div class="item-details">
+                            <div class="info-box">
+                                                               
+								
+								<center><iframe src="TESTI/index_powerpoint_test.html" width="100%" height="400px" ></iframe></center><br>
+								
+								<center>
+								<table border=0 width=650>
+								<td>
+								<center> <a href="https://onlinetestpad.com/7cvr7v76uwd6k" target=new> <img src="Image_testi/qr-code_powerpoint.png" width=170 title="Щелкните по изображению QR-кода для прохождения тестового задания на ПК  в режиме online"></a> </center>
+								</td>
+								
+								<td>
+								<center><h4>QR-код для прохождения тестового задания <br>"Средство подготовки презентаций MS PowerPoint 2010" <br>в режиме online</h4></center>
+								</td>
+								
+								</table></center>
+								
+									
+                            </div>
+                        </div>
+                    </li>
+					
+					
+					
+					
+					
+					
+					
+					
+                </ul>
+            </div>
+            
+            <!-- Вкладка Кроссворды -->
+            <div class="tab-content" id="krossvord">
+                                
+                <ul class="content-list">
+				<div><b><font size="+1" color="#6897d9">Наименование кроссвордов</font></b></div><br>
+                    <li class="content-item">
+                        <div class="item-header">Кроссворд по учебному предмету "Электронный офис"</div>
+                        <div class="item-details">
+                            <div class="info-box">
+                                
+							<center><iframe src="TESTI/index_krossvord.html" width="100%" height="900px"></iframe></center><br>
+								
+								<center>
+								<table border=0 width=650>
+								<td>
+								<center> <a href="https://onlinetestpad.com/3udhfdqvqfg4e" target=new> <img src="Image_testi/qr-code_krossvord.png" width=170 title="Щелкните по изображению QR-кода для прохождения теста на ПК  в режиме online"></a> </center>
+								</td>
+								
+								<td>
+								<center><h4>QR-код для прохождения кроссворда по учебному предмету "Электронный офис"
+								<br>в режиме online</h4></center>
+								</td>
+								
+								</table></center>	
+	
+								
+                            </div>
+                        </div>
+                    </li>
+                                        
+                </ul>
+            </div>
+			
+			
+			
+			<!-- Вкладка ОКР -->
+            <div class="tab-content active" id="okr">
+                                
+                <ul class="content-list">
+				
+                    <li class="content-item">
+                        <div class="item-header">Перечень теоертических вопросов и практических заданий для проведения ОКР</div>
+                        <div class="item-details">
+                            <div class="info-box">
+                                
+								<center><b>Обязательная контрольная работа <br>по учебному предмету «Электронный офис»</b></center>
+								<br>
+								<center><b>Перечень вопросов</b></center>
+				<p>				
+				<dd style="text-indent:20px; text-align:justify">1.	Изложите назначение приложения MS Word 2010.</dd>
+				<dd style="text-indent:20px; text-align:justify">2.	Дайте определение, что понимают под форматированием текста. Перечислите параметры, устанавливаемые в диалоговом окне Шрифт.</dd>
+				<dd style="text-indent:20px; text-align:justify">3.	Укажите, в каких единицах измеряется размер шрифта текста.</dd>
+				<dd style="text-indent:20px; text-align:justify">4.	Укажите, нажатие какой из клавиш (комбинации клавиш) позволяет изменить регистр символов текста.</dd>
+				<dd style="text-indent:20px; text-align:justify">5.	Продолжите фразу: Для придания привлекательности и выразительности различным частям документа (к тексту, таблице, странице и др.) используется диалоговое окно…</dd>
+				<dd style="text-indent:20px; text-align:justify">6.	Дайте определение, что называют колонтитулами. Укажите виды создаваемых колонтитулов в документе MS Word.</dd> 
+				<dd style="text-indent:20px; text-align:justify">7.	Укажите, на каких страницах появляется колонтитул при его вставке в область колонтитула документа, не имеющей титульной страницы.</dd>
+				<dd style="text-indent:20px; text-align:justify">8.	Укажите правильный порядок следования вариантов ответа последовательности действий, выполняемых при формировании оглавления, если для главных заголовков текста созданного в MS Word, установлен необходимый стиль.</dd>
+				<dd style="text-indent:20px; text-align:justify">Опишите один из способов по обновлению нумерации страниц в уже существующем оглавлении.</dd>
+				<dd style="text-indent:20px; text-align:justify">9.	Укажите правильный порядок следования вариантов ответа последовательности действий, выполняемых при создании нумерованного списка в Word.</dd>
+				<dd style="text-indent:20px; text-align:justify">Укажите типы списков создаваемых в приложении MS Word.</dd>
+				<dd style="text-indent:20px; text-align:justify">10.	Дайте определение, что называют гиперссылкой. Укажите отличия гиперссылки от обычного текста.</dd>
+				<dd style="text-indent:20px; text-align:justify">11.	Дайте определение, что называют макросом. Укажите параметры, устанавливаемые в диалоговом окне Запись макроса.</dd>
+				<dd style="text-indent:20px; text-align:justify">12.	Укажите, нажатием какой клавиши при вводе текста с клавиатуры осуществляется переход на новую строку внутри абзаца в текстовом редакторе Microsoft Word.</dd>
+				<dd style="text-indent:20px; text-align:justify">13.	Установите соответствие между комбинацией клавиш и соответствующим ее функциональным назначением в приложении MS Word 2010.</dd>
+				<dd style="text-indent:20px; text-align:justify">Опишите отличие команды Сохранить от команды Сохранить как.</dd>
+				<dd style="text-indent:20px; text-align:justify">14.	Установите соответствие между кнопками и действиями, которые они выполняют.</dd>
+				<dd style="text-indent:20px; text-align:justify">Укажите параметры, устанавливаемые в диалоговом окне Буквица.</dd>
+				<dd style="text-indent:20px; text-align:justify">15.	Изложите назначение приложения MS Excel 2010.</dd> 
+				<dd style="text-indent:20px; text-align:justify">16.	Укажите, какие элементы окна приложения специфичны (не используются в других приложениях) для Excel.</dd>
+				<dd style="text-indent:20px; text-align:justify">17.	Укажите клавишу, нажатие которой позволяет войти в режим редактирования содержимого ячейки электронной таблицы Microsoft Excel.</dd>
+				<dd style="text-indent:20px; text-align:justify">18.	Укажите правильный порядок следования вариантов ответа последовательности действий, выполняемых при редактировании данных в ячейках электронной таблицы.</dd>
+				<dd style="text-indent:20px; text-align:justify">Опишите назначение следующих кнопок-команд:  <img src="image_kontrol/excel_kontrol_knopri_komandi.jpg" width=60>.</dd>
+				<dd style="text-indent:20px; text-align:justify">19.	Продолжите фразу: Содержимое активной ячейки отображается в ...</dd>
+				<dd style="text-indent:20px; text-align:justify">20.	Перечислите типы прогрессий создаваемых в MS Excel и дайте им определения.</dd>
+				<dd style="text-indent:20px; text-align:justify">21.	Укажите правильный порядок следования вариантов ответа последовательности действий, выполняемых при создании геометрической прогрессии с помощью команды Прогрессия в MS Excel.</dd>
+				<dd style="text-indent:20px; text-align:justify">Перечислите параметры, устанавливаемые в диалоговом окне Прогрессия.</dd>
+				<dd style="text-indent:20px; text-align:justify">22.	Укажите, из каких элементов может состоять формула в MS Excel.</dd>
+				<dd style="text-indent:20px; text-align:justify">23.	Укажите типы ссылок на ячейки электронной таблицы, используемых в MS Excel.</dd>
+				<dd style="text-indent:20px; text-align:justify">24.	Установите соответствие между адресом ячейки электронной таблицы и соответствующим типом ссылки.</dd>
+				<dd style="text-indent:20px; text-align:justify">Опишите последовательность действий преобразования типа ссылки на ячейку электронной таблицы. Укажите, из чего состоит адрес ячейки электронной таблицы.</dd>
+				<dd style="text-indent:20px; text-align:justify">25.	Продолжите фразу: В Microsoft Excel при копировании формулы из одной ячейки рабочего листа в другую, содержащую ее абсолютные ссылки ...</dd>
+				<dd style="text-indent:20px; text-align:justify">26.	Укажите, какой вид примет формула  =A4+$D$1 при копировании её из ячейки C4 в ячейку D4.</dd>
+				<dd style="text-indent:20px; text-align:justify">27.	Укажите, какие из приведенных ниже выражений удовлетворяют правилам построения формул Excel.</dd>
+				<dd style="text-indent:20px; text-align:justify">28.	Укажите имена каких строк и столбцов при копировании формулы =$F15+K$44 будут корректироваться.</dd>
+				<dd style="text-indent:20px; text-align:justify">29.	Укажите синтаксис и опишите назначение функции СЧЕТЕСЛИ. Укажите, к какой категории относится данная функция, а также с чего начинается формула в MS Excel.</dd>
+				<dd style="text-indent:20px; text-align:justify">30.	Укажите синтаксис и опишите назначение функции СРЗНАЧ. Укажите, к какой категории относится данная функция, а также с чего начинается формула в MS Excel.</dd>
+				<dd style="text-indent:20px; text-align:justify">31.	Укажите синтаксис и опишите назначение функции ЕСЛИ. Укажите, к какой категории относится данная функция, а также с чего начинается формула в MS Excel.</dd>
+				<dd style="text-indent:20px; text-align:justify">32.	Укажите синтаксис и опишите назначение функции И. Укажите, к какой категории относится данная функция, а также с чего начинается формула в MS Excel.</dd>
+				<dd style="text-indent:20px; text-align:justify">33.	Укажите синтаксис и опишите назначение функции ИЛИ. Укажите, к какой категории относится данная функция, а также с чего начинается формула в MS Excel.</dd>
+				<dd style="text-indent:20px; text-align:justify">34.	Укажите результат вычисления указанной формулы...</dd>
+				<dd style="text-indent:20px; text-align:justify">35.	Дайте определение, что понимают под фильтрацией данных. Назовите виды используемых фильтров в MS Excel. Укажите параметры, устанавливаемые в диалоговом окне Расширенный фильтр.</dd>
+				<dd style="text-indent:20px; text-align:justify">36.	Продолжите фразу: После применения автофильтра к диапазону ячеек электронной таблицы Microsoft Excel записи, не удовлетворяющие заданным условиям – ...</dd>
+				<dd style="text-indent:20px; text-align:justify">37.	Установите соответствие между кнопками и действиями, которые они выполняют.</dd>
+				<dd style="text-indent:20px; text-align:justify">Укажите параметры, устанавливаемые в диалоговом окне Промежуточные итоги.</dd>
+				<dd style="text-indent:20px; text-align:justify">38.	Изложите назначение приложения MS Access 2010.</dd>
+				<dd style="text-indent:20px; text-align:justify">39.	Дайте определение понятию База данных. Назовите объекты, создаваемые в СУБД MS Access 2010. </dd>
+				<dd style="text-indent:20px; text-align:justify">40.	Установите соответствие между объектом СУБД MS Access и его назначением.</dd>
+				<dd style="text-indent:20px; text-align:justify">Назовите способы создания формы в СУБД MS Access. Назовите, из каких разделов состоит форма в режиме конструктора.</dd>
+				<dd style="text-indent:20px; text-align:justify">41.	Укажите, какие из приведенных объектов относятся к объектам базы данных Microsoft Access.</dd>
+				<dd style="text-indent:20px; text-align:justify">42.	Продолжите фразу: Каждая запись таблицы в базе данных содержит информацию о ...</dd>
+				<dd style="text-indent:20px; text-align:justify">43.	Установите соответствие между указанными данными и их типами данных.</dd>
+				<dd style="text-indent:20px; text-align:justify">Назовите базовые свойства поля таблицы.
+				<dd style="text-indent:20px; text-align:justify">44.	Установите соответствие между приведенными данными и их типами.</dd>
+				<dd style="text-indent:20px; text-align:justify">Опишите назначение свойства поля таблицы – Условие на значение.</dd>
+				<dd style="text-indent:20px; text-align:justify">45.	Укажите, какое свойство полей таблиц баз данных Microsoft Access служит для ограничения ввода данных.</dd>
+				<dd style="text-indent:20px; text-align:justify">46.	Дайте определение ключевому полю. Назовите, какие существуют связи отношений между таблицами базы данных.</dd>
+				<dd style="text-indent:20px; text-align:justify">47.	Укажите основное требование, предъявляемое к значениям в ключевых полях.</dd>
+				<dd style="text-indent:20px; text-align:justify">48.	Дайте определение понятию Запрос. Назовите типы создаваемых запросов.</dd>
+				<dd style="text-indent:20px; text-align:justify">49.	Укажите, какие из указанных записей будут отображены, если в запросе базы данных Microsoft Access для соответствующего поля введено условие отбора. </dd>
+				<dd style="text-indent:20px; text-align:justify">50.	Установите соответствие между кнопками и действиями, которые они выполняют.</dd>
+				<dd style="text-indent:20px; text-align:justify">Укажите имена вкладок, в которых расположены команды: Схема данных, Импорт электронной таблицы Excel, Конструктор запросов.</dd>
+				<dd style="text-indent:20px; text-align:justify">51.	Изложите назначение приложения MS PowerPoint 2010.</dd>
+				<dd style="text-indent:20px; text-align:justify">52.	Укажите правильный порядок следования вариантов ответа последовательности действий, выполняемых при создании управляющей кнопки в MS PowerPoint.</dd>
+				<dd style="text-indent:20px; text-align:justify">Перечислите параметры, устанавливаемые в диалоговом окне Настройка действия.</dd>
+				<dd style="text-indent:20px; text-align:justify">53.	Установите соответствие между кнопками и действиями, которые они выполняют.</dd>
+				<dd style="text-indent:20px; text-align:justify">Перечислите параметры настройки визуальных эффектов анимации.</dd>
+				<dd style="text-indent:20px; text-align:justify">54.	Установите соответствие между изображением эффекта анимации и его отношением к соответствующей группе эффектов.</dd>
+				<dd style="text-indent:20px; text-align:justify">Назовите способы начала воспроизведения визуальных эффектов анимации.</dd>
+				<dd style="text-indent:20px; text-align:justify">55.	Дайте определения понятиям: составной документ, источник, приемник.</dd>
+				<dd style="text-indent:20px; text-align:justify">56.	Укажите, какие существуют способы обмена данными между приложениями Microsoft Office.</dd>
+				<dd style="text-indent:20px; text-align:justify">57.	Изложите назначение приложения Microsoft Visio 2010.</dd>
+				</p>
+
+					<center><b><font size="+1">Практическое задание</font></b></center>	<br>		
+								
+					<p><strong>ЗАДАНИЕ 1. Обработка информации средствами ТП MS Word</strong></p>
+					
+					<p>
+					<dd style="text-indent:40px; text-align:justify">Исходные файлы:</dd>
+					<dd style="text-indent:40px; text-align:justify"><i>образец.jpg</i> – образец оформления документа</dd>
+					<dd style="text-indent:40px; text-align:justify"><i>nesvigskiy.jpg </i>– графический файл для вставки в документ</dd>
+					<dd style="text-indent:40px; text-align:justify"><i>Исходный текст о замке.docx</i> – текстовый документ, содержащий исходный текст</dd>
+					</p>
+					
+					<p><b>Условие задания:</b></p>
+					<p>Создайте новый документ (ОКР_практическое задание Word.docx) по соответствующему образцу (файл: <b>образец.jpg</b>) с выполнением ниже перечисленных требований.</p>
+					
+					<p>
+					<dd style="text-indent:20px; text-align:justify"><b>Требования к оформлению документа</b>:</dd>
+				<dd style="text-indent:20px; text-align:justify">1.	Документ должен состоять из одной страницы формата A4, альбомной ориентации.</dd>
+				<dd style="text-indent:20px; text-align:justify">2.	Документ обрамлен в рамку, указанного в образце вида.</dd>
+				<dd style="text-indent:30px; text-align:justify">2.1.	Цвет рамки – синий; ширина (толщина) – 10 пт;</dd>
+				<dd style="text-indent:20px; text-align:justify">3.	Документ имеет указанные параметры страницы: левое и правое поля – по 2 см; верхнее и нижнее – по 2,5 см.</dd>
+				<dd style="text-indent:20px; text-align:justify">4.	Документ имеет верхний колонтитул с текстом: «Обязательная контрольная работа».</dd>
+				<dd style="text-indent:30px; text-align:justify">4.1.	Цвет текста колонтитула – темно-бирюзовый; размер текста – 12пт; тип шрифта – Impact;</dd>
+				<dd style="text-indent:30px; text-align:justify">4.2.	В нижнем колонтитуле содержится нумерация документа.</dd>
+				<dd style="text-indent:20px; text-align:justify">5.	Создайте заголовок документа Несвижский замок, оформив его объектом WordArt.</dd>
+				<dd style="text-indent:30px; text-align:justify">5.1.	Примените стиль к тексту WordArt: Заливка – Светло-коричневый, текст 2, контур – фон 2.</dd>
+				<dd style="text-indent:30px; text-align:justify">5.2.	Тип шрифта текста: Tahoma; размер шрифта – 20пт; выравнивание – поцентру.</dd>
+				<dd style="text-indent:20px; text-align:justify">6.	Разместите текстовую и графическую информацию в документе в соответствии с образцом:</dd>
+				<dd style="text-indent:30px; text-align:justify">6.1.	Текст документа выровнен по ширине; тип шрифта текста – Monotype Corsiva; размер – 13; отступ «красной строки» – 1,0 см.</dd>
+				<dd style="text-indent:30px; text-align:justify">6.2.	вставленный в документ графический файл имеет следующие размеры – 5,35см.х9,0см. (ВхШ).</dd>
+				<dd style="text-indent:20px; text-align:justify">7.	Соответствующие фрагменты текста оформите требуемыми параметрами.</dd>
+				<dd style="text-indent:20px; text-align:justify">8.	Создайте и оформите текст Дополнительная информация гиперссылкой на ресурс https://www.belarus.by/ru/travel/belarus-life/nesvizh-palace, открываемый в новом окне.</dd>
+				</p>
+
+			<p><strong>ЗАДАНИЕ 2. Обработка информации средствами ТП Excel</strong></p>
+
+				<p>
+					<dd style="text-indent:40px; text-align:justify">Исходный файл:</dd>
+					<dd style="text-indent:40px; text-align:justify"><i>Ведомость уценки товара.xlsx</i> – рабочая книга, содержащая информацию о товаре.</dd>
+				</p>
+								
+					<p>1.	Откройте исходный файл.</p>
+					<p><b>Условие задания:</b></p>
+					<p>
+					<dd style="text-indent:20px; text-align:justify">Торговый склад производит уценку хранящейся продукции. На основании исходных данных предоставленной ведомости рассчитайте цену товара после уценки, исходя из следующих условий:</dd>
+				<dd style="text-indent:40px; text-align:justify">–	если продукция хранится на складе 10 месяцев или дольше, то она уценивается в 2 раза, а если срок хранения превышает 6 месяцев, но не достигает 10 месяцев, то в 1,5 раза, в остальных случаях – цена остается неизменной.</dd>
+				</p>
+				<p><b>Примечание</b>: соблюдайте автоматизацию вычислений.</p>
+
+				<p>
+				<dd style="text-indent:20px; text-align:justify"><b>Требования к оформлению:</b></dd>
+				<dd style="text-indent:30px; text-align:justify">–	Переименуйте имя листа Лист 1 в имя листа под названием Ведомость.</dd>
+				<dd style="text-indent:30px; text-align:justify">–	Измените цвет ярлычка рабочего листа Ведомость на оранжевый.</dd>
+				<dd style="text-indent:30px; text-align:justify">–	Установите для данных столбцов C и D – денежный формат, Br.</dd>
+				<dd style="text-indent:30px; text-align:justify">–	Примените параметры форматирования к исходной таблице в соответствии с образцом.</dd>
+				</p>	
+
+				<center><img src="image_kontrol/rezult_excel.jpg" width=470></center>
+				<center>Рисунок 1 – Образец исходной таблицы</center>
+				
+				<p>
+				<dd style="text-indent:20px; text-align:justify">2.	Определите количество Товара, цена которых после уценки превышает или равна 1,75 Br. Результат поместите в ячейку D13.</dd>
+				
+				<dd style="text-indent:20px; text-align:justify">3.	Создайте копию рабочего листа Ведомость. Переименуйте копию листа в имя листа под названием Фильтрация.</dd>
+				
+				<dd style="text-indent:20px; text-align:justify">4.	На рабочем листе Фильтрация найдите и отобразите только те данные, цена которых после уценки находится в диапазоне от 1,5 Br до 2,4 Br.</dd>
+				<dd style="text-indent:20px; text-align:justify">5.	Сохраните файл под именем <i>ОКР_практическое задание Excel.xlsx</i>.</dd>
+				</p>
+				
+				<p><strong>ЗАДАНИЕ 3. Система управления базами данных MS Access 2010</strong></p>
+				
+				<p>
+					<dd style="text-indent:40px; text-align:justify">Исходный файл:</dd>
+					<dd style="text-indent:40px; text-align:justify"><i>СУБД Access.accdb</i> – база данных, содержащая некоторые сведения о сотрудниках.</dd>
+				</p>
+								
+					<p>1.	Откройте исходный файл.</p>
+					
+					<p>
+					
+					<dd style="text-indent:20px; text-align:justify"><b>Требования к выполнению задания:</b></dd>
+					
+					<dd style="text-indent:20px; text-align:justify">1.	Обратитесь к базе данных со следующими типами запросов:</dd>
+					<dd style="text-indent:30px; text-align:justify">a.	Создайте запрос с выводом всех сведений о сотрудниках, чьи фамилии начинаются на букву К, а имена на буквы А и Н. Запрос сохраните под именем «Отбор по фамилии и имени».</dd>
+					<dd style="text-indent:30px; text-align:justify">b.	Создайте запрос с выводом всех сведений о сотрудниках, родившихся позже 1970г. Запрос сохраните под именем «Отбор по дате рождения».</dd>
+					<dd style="text-indent:30px; text-align:justify">c.	Создайте запрос с параметром, позволяющий при вводе первой буквы фамилии сотрудника и указании (вводе) семейного положения получить полную информацию о нем. Запрос сохраните под именем «Отбор по 1-ой букве фамилии и сем_положению».</dd>
+					<dd style="text-indent:30px; text-align:justify">d.	Создайте итоговый запрос (с группировкой данных), который позволяет подсчитать количество служивших и не служивших в ВС. Запрос сохраните под именем «Количество служивших и не служивших в ВС».</dd>
+					<dd style="text-indent:20px; text-align:justify">2.	На основании таблицы Сведения о сотрудниках создайте форму в соответствии с образцом. Форму сохраните под именем Информация о сотрудниках.</dd>
+					<dd style="text-indent:30px; text-align:justify">a.	Примените соответствующие параметры форматирования к элементам формы.</dd>
+					</p>
+					
+					<center><img src="image_kontrol/ccess_resultat_forma.jpg" width=460></center>
+				<center>Рисунок 2 – Образец формы Информация о сотрудниках</center>
+				<p>
+				<dd style="text-indent:20px; text-align:justify">3.	Результат выполнения задания сохраните в файле под именем <i>ОКР_СУБД Access.accdb</i>.</dd></p>
+				
+				
+				<center><b>Задания</b></center><br>
+				
+				<center><iframe src="file/varianti_zadaniy_OKR.pdf" width="95%" height="800px"></iframe></center><br>
+				
+				<center><b>Критерии оценки заданий обязательной контрольной работы по учебному предмету «Электронный офис»</b></center><br>
+				
+				<p>Шкала, определяющая максимальное количество баллов за выполнение заданий обязательной контрольной работы, включающей 14 заданий</p>
+				
+				<center><table width=400 border=1 cellspacing=0>
+				
+				<tr>
+				<th>Номер задания</th>
+				<th>Максимальное количество баллов за выполнение задания</th>
+				</tr>
+				<tr>
+				<td align=center>1</td>
+				<td align=center>1</td>
+				</tr>
+				<tr>
+				<td align=center>2</td>
+				<td align=center>1</td>
+				</tr>
+				<tr>
+				<td align=center>3</td>
+				<td align=center>1</td>
+				</tr>
+				<tr>
+				<td align=center>4</td>
+				<td align=center>1</td>
+				</tr>
+				<tr>
+				<td align=center>5</td>
+				<td align=center>2</td>
+				</tr>
+				<tr>
+				<td align=center>6</td>
+				<td align=center>2</td>
+				</tr>
+				<tr>
+				<td align=center>7</td>
+				<td align=center>3</td>
+				</tr>
+				<tr>
+				<td align=center>8</td>
+				<td align=center>3</td>
+				</tr>
+				<tr>
+				<td align=center>9</td>
+				<td align=center>3</td>
+				</tr>
+				<tr>
+				<td align=center>10</td>
+				<td align=center>3</td>
+				</tr>
+				<tr>
+				<td align=center>11</td>
+				<td align=center>4</td>
+				</tr>
+				<tr>
+				<td align=center>12</td>
+				<td align=center>4</td>
+				</tr>
+				<tr>
+				<td align=center>13</td>
+				<td align=center>4</td>
+				</tr>
+				<tr>
+				<td align=center>14</td>
+				<th align=center>26</th>
+				</tr>
+				<tr>
+				<td align=center style="text-indent:25px">14.1</td>
+				<td align=center>6</td>
+				</tr>
+				<tr>
+				<td align=center style="text-indent:25px">14.2</td>
+				<td align=center>10</td>
+				</tr>
+				<tr>
+				<td align=center style="text-indent:25px">14.3</td>
+				<td align=center>10</td>
+				</tr>
+				
+				</table>
+				</center><br>
+				
+				<p>Шкала перевода суммарного количества баллов, полученных учащимся за выполнение обязательной контрольной работы, включающей 8 заданий, в отметку в баллах по десятибалльной шкале</p>
+				
+				
+				<center><table width=550 border=1 cellspacing=0>
+				
+				<tr>
+				<th>Количество баллов, полученных учащимся</th>
+				<th>Отметка по десятибалльной шкале оценки результатов учебной деятельности учащихся</th>
+				</tr>
+				<tr>
+				<td align=center>1-2</td>
+				<td align=center>1</td>
+				</tr>
+				<tr>
+				<td align=center>3-5</td>
+				<td align=center>2</td>
+				</tr>
+				<tr>
+				<td align=center>6-10</td>
+				<td align=center>3</td>
+				</tr>
+				<tr>
+				<td align=center>11-19</td>
+				<td align=center>4</td>
+				</tr>
+				<tr>
+				<td align=center>20-30</td>
+				<td align=center>5</td>
+				</tr>
+				<tr>
+				<td align=center>31-40</td>
+				<td align=center>6</td>
+				</tr>
+				<tr>
+				<td align=center>41-48</td>
+				<td align=center>7</td>
+				</tr>
+				<tr>
+				<td align=center>49-54</td>
+				<td align=center>8</td>
+				</tr>
+				<tr>
+				<td align=center>55-57</td>
+				<td align=center>9</td>
+				</tr>
+				<tr>
+				<td align=center>58</td>
+				<td align=center>10</td>
+				</tr>
+				</table>
+				</center>
+				<br><br><br><br>
+				
+				
+				<p>
+								
+								<dd style="text-indent:20px; text-align:left"><pre>Преподаватель: 					А.В. Солоневич</pre></dd>
+								<dd style="text-indent:20px; text-align:left"><pre>Обсуждено и одобрено на заседании цикловой комиссии информатики и вычислительной техники</pre></dd>
+								<dd style="text-indent:20px; text-align:left"><pre>Протокол № 1 от 09 сентября 2026г.</pre></dd>
+								<dd style="text-indent:20px; text-align:left"><pre>Председатель цикловой комиссии:			Ю.С. Бурназова</pre></dd>
+								
+								</p>
+	
+				
+                            </div>
+                        </div>
+                    </li>
+                    
+                    
+                </ul>
+            </div>
+			
+	
+			
+			
+			
+			
+			
+        </div>
+
+		
+		
+    </div>
+			
+
+
+
+
+	
+	<div class="container">
+        
+        <b><font size="+1" color="#1554ad">Материалы промежуточной аттестации</font></b><br><br>
+        
+		
+		
+		<div class="tabs-container">
+            <div class="tabs-header">
+                <div class="tab" data-tab="ekzamen">Материалы к экзамену</div>
+            </div>
+            
+                        			
+			
+                   
+            
+			
+			
+			
+			
+			<!-- Вкладка Экзамен -->
+            <div class="tab-content" id="ekzamen">
+                                
+                <ul class="content-list">
+                    <li class="content-item">
+                        <div class="item-header">Перечень экзаменационных теоретических вопросов и практических заданий</div>
+                        <div class="item-details">
+                            <div class="info-box">
+                                
+                                <p>
+								<br>
+								<br>
+								<br>
+
+								<center><b>Перечень экзаменационных теоретических вопросов и практических заданий по учебному предмету «Электронный офис»</b></center>
+								<br>								
+								<center><i>Вопросы</i></center>
+								
+								<p>
+								<dd style="text-indent:20px; text-align:justify">1.	Сформулируйте способы запуска и завершения работы текстового редактора MS Word 2010, способы создания, открытия и сохранения документа MS Word; Назовите элементы интерфейса окна приложения.</dd>
+								<dd style="text-indent:20px; text-align:justify">2.	Опишите последовательность действий настройки панели быстрого доступа и ленты (создания вкладки и добавления групп команд).</dd>
+								<dd style="text-indent:20px; text-align:justify">3.	Опишите форматирование символов, форматирование и оформление абзацев в MS Word 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">4.	Сформулируйте назначение и опишите принцип работы инструментом форматирование по образцу; Изложите назначение и возможности диалогового окна «Границы и заливка».</dd>
+								<dd style="text-indent:20px; text-align:justify">5.	Опишите алгоритм действий создания сносок и колонтитулов в MS Word 2010.</dd> 
+								<dd style="text-indent:20px; text-align:justify">6.	Назовите способы создания оглавления; Опишите каждый из способов создания оглавления в MS Word 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">7.	Укажите и опишите способы создания и редактирования таблиц в MS Word 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">8.	Опишите работу по созданию гиперссылок в MS Word 2010: связь гиперссылки с файлом, с местом в документе. </dd>
+								<dd style="text-indent:20px; text-align:justify">9.	Дайте определение, что называют макросом; Укажите, для каких целей используют макросы; Опишите работу с макросами в MS Word 2010: запись и воспроизведение макросов.</dd> 
+								<dd style="text-indent:20px; text-align:justify">10. Сформулируйте назначение и возможности приложения MS Excel 2010; Назовите и охарактеризуйте элементы окна интерфейса приложения MS Excel 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">11.	Перечислите и опишите операции, выполняемые над рабочими листами книги MS Excel 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">12.	Опишите последовательность действий ввода и редактирования данных в ячейках таблицы MS Excel 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">13.	Дайте определения формуле, функции в MS Excel; Приведите примеры; Опишите работу с мастером функций в MS Excel 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">14.	Изложите последовательность действий автозаполнения значений ячеек с помощью маркера заполнения значений, с помощью команды Прогрессия.</dd>
+								<dd style="text-indent:20px; text-align:justify">15.	Опишите алгоритм действий по созданию списков автозаполнения в ТП MS Excel 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">16.	Перечислите типы ссылок используемых в Microsoft Excel 2010; Дайте им краткую характеристику; Приведите примеры решения задач на их применение.</dd>
+								<dd style="text-indent:20px; text-align:justify">17.	Изложите назначение инструмента «Условное форматирование»; Опишите последовательность действий применения условного форматирования.</dd>
+								<dd style="text-indent:20px; text-align:justify">18.	Укажите синтаксис и опишите назначение следующих функций: МИН, МАКС, СРЗНАЧ, МИНА, СЧЕТЕСЛИ, МАКСА, СЧЕТ; Укажите, к какой категории относятся данные функции.</dd>
+								<dd style="text-indent:20px; text-align:justify">19.	Укажите синтаксис и опишите назначение следующих функций: И, ЕСЛИ, ИЛИ, ИСТИНА; Укажите, к какой категории относятся данные функции.</dd>
+								<dd style="text-indent:20px; text-align:justify">20.	Опишите действия в MS Excel 2010 по построению и редактированию диаграмм, графика функции; Назовите элементы диаграммы.</dd>
+								<dd style="text-indent:20px; text-align:justify">21.	Укажите, что понимают под фильтрацией данных. Опишите работу с фильтрами в MS Excel 2010; </dd>
+								<dd style="text-indent:20px; text-align:justify">22.	Охарактеризуйте программное средство создания мультимедийных презентаций; Сформулируйте требования, предъявляемые к презентации.</dd>
+								<dd style="text-indent:20px; text-align:justify">23.	Поясните вставку текста, рисунков, звука и видеоклипов на слайды презентации.</dd>
+								<dd style="text-indent:20px; text-align:justify">24.	Укажите область применения, и для каких целей используют управляющие кнопки; Изложите последовательность действий создания управляющих кнопок.</dd>
+								<dd style="text-indent:20px; text-align:justify">25.	Опишите работу в MS PowerPoint 2010 по добавлению визуальных эффектов анимации к объектам слайдов презентации и настройке времени анимации.</dd>
+								<dd style="text-indent:20px; text-align:justify">26.	Дайте определения следующим понятиям: база данных, реляционная база данных, СУБД. Охарактеризуйте объекты базы данных MS Access 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">27.	Назовите и охарактеризуйте типы данных, используемые для хранения информации в таблицах MS Access 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">28.	Сформулируйте назначение объекта базы данных Таблица; Опишите последовательность действий создания таблицы в MS Access в режиме конструктора. Опишите базовые свойства полей таблицы.</dd>
+								<dd style="text-indent:20px; text-align:justify">29.	Дайте определение ключевому полю; Перечислите способы создания ключевого поля; Назовите, какие существуют связи отношений между таблицами базы данных.</dd>
+								<dd style="text-indent:20px; text-align:justify">30.	Сформулируйте условия, которые необходимо учитывать при связи двух таблиц отношением один-к-одному; Приведите пример связи двух таблиц данным отношением.</dd>
+								<dd style="text-indent:20px; text-align:justify">31.	Сформулируйте условия, которые необходимо учитывать при связи двух таблиц отношением один-ко-многим; Приведите пример связи двух таблиц данным отношением.</dd>
+								<dd style="text-indent:20px; text-align:justify">32.	Дайте определение запросу; Перечислите типы создаваемых запросов; Опишите алгоритм действий создания запроса на выборку; Приведите пример.</dd>
+								<dd style="text-indent:20px; text-align:justify">33.	Охарактеризуйте операторы сравнения, используемые в условиях отбора при создании запросов в СУБД MS Access.</dd> 
+								<dd style="text-indent:20px; text-align:justify">34.	Укажите, что является признаком наличия запроса с параметром; Опишите алгоритм действий создания запроса с параметром; Приведите пример.</dd>
+								<dd style="text-indent:20px; text-align:justify">35.	Дайте определение запросу; Перечислите типы создаваемых запросов; Опишите алгоритм действий создания запроса с группировкой данных.</dd>
+								<dd style="text-indent:20px; text-align:justify">36.	Сформулируйте назначение объекта базы данных Форма. Изложите алгоритм действий создания формы с помощью мастера форм.</dd>
+								<dd style="text-indent:20px; text-align:justify">37.	Изложите алгоритм действий создания формы в режиме конструктора. Изложите последовательность действий добавления элемента управления на форму.</dd>
+								<dd style="text-indent:20px; text-align:justify">38.	Назовите и охарактеризуйте основные разделы формы в режиме конструктора; Изложите алгоритм действий создания вычисляемых полей на форме.</dd>
+								<dd style="text-indent:20px; text-align:justify">39.	Укажите назначение объекта базы данных Отчет; Опишите последовательность действий создания отчета с помощью мастера отчетов.</dd>
+								<dd style="text-indent:20px; text-align:justify">40.	Опишите возможности совместного использования программ пакета. Дайте определения понятиям: составной документ, источник, приемник.</dd>
+								<dd style="text-indent:20px; text-align:justify">41.	Изложите последовательность действий создания составного документа при помощи мыши, через буфер обмена, через буфер обмена по технологии OLE.</dd>
+								<dd style="text-indent:20px; text-align:justify">42.	Изложите алгоритм действий импорта данных электронной таблицы Excel; Сформулируйте, в чем заключается отличие операции импорта данных от связывания данных электронной таблицы Excel.</dd>
+								<dd style="text-indent:20px; text-align:justify">43.	Укажите, какие этапы включает в себя процедура слияния; Опишите последовательность действий по использованию процедуры слияния документов MS Word 2010.</dd>
+								</p>
+								
+								<center><i>Задания</i></center>
+								
+								<p>
+								<dd style="text-indent:20px; text-align:justify">1.	Запись макросов в ТП MS Word 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">2.	Использование функций при решении задач в ТП MS Excel 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">3.	Настройка панели быстрого доступа и ленты в ТП MS Word 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">4.	Отбор данных с помощью расширенного фильтра в ТП MS Excel 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">5.	Построение графика функции в ТП MS Excel 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">6.	Построение диаграмм в ТП MS Excel 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">7.	Решение задач на использование инструмента “Условное форматирование” в ТП MS Excel 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">8.	Связь таблиц отношением “один-к-одному” в СУБД Access 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">9.	Создание гиперссылок: связь гиперссылки с местом в документе в ТП MS Word 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">10.	Создание запросов на выборку в СУБД Access 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">11.	Создание запросов с параметром в СУБД Access 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">12.	Создание итоговых запросов в СУБД Access 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">13.	Создание и настройка действия управляющих кнопок в MS PowerPoint 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">14.	Создание колонтитулов в ТП MS Word 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">15.	Создание оглавления в ТП MS Word 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">16.	Создание презентации в MS PowerPoint 2010. </dd>
+								<dd style="text-indent:20px; text-align:justify">17.	Создание произвольного показа слайдов в MS PowerPoint 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">18.	Создание списка иллюстраций в ТП MS Word 2010.</dd>
+								<dd style="text-indent:20px; text-align:justify">19.	Создание и редактирование таблиц в ТП MS Word 2010. Вычисления в таблицах.</dd>
+								<dd style="text-indent:20px; text-align:justify">20.	Форматирование и оформление абзацев в ТП MS Word 2010.</dd>
+								</p>
+								<br>
+								<br>
+								
+								
+								
+								
+								
+								</p>
+
+                            </div>
+                        </div>
+                    </li>
+                                        
+                </ul>
+            </div>
+			
+			
+        </div>
+
+		
+		
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+           
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		   <hr class="divider-50">
+       
+    
+		
+	
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>О себе:</h4>
+                    <p><i class="fas fa-user footer-icon"></i>Солоневич Александр Васильевич, преподаватель</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Место работы:</h4>
+                    <p><i class="fas fa-university footer-icon"></i>УО "Пинский ГКтиТ"</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Контактная информация:</h4>
+                    <p><i class="fas fa-envelope footer-icon"></i>E-mail: kabinet_11_it@mail.ru</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Дополнительные ресурсы:</h4>
+                    <a href="http://www.i299776s.beget.tech" target="_blank"><i class="fas fa-globe footer-icon"></i>Сайт разработчика</a>
+                    
+                </div>
+            </div>
+            
+                <div class="footer-divider"></div>
+            <div class="copyright">
+                <p>Copyright &copy; 2026. Все права защищены.</p>
+                <p>Материалы ресурса предназначены для использования в образовательных целях</p>
+            </div>
+        </div>
+    </footer>
+
+     
+	
+</body>
+</html>

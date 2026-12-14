@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЭУМК "Электронный офис"</title>
+    <script src="../script/script_glavn.js" async></script>
+	<script src="../script/forma_svyas_contact.js" ></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<link rel="stylesheet" href="../css/teoretik.css">
+	<link rel="stylesheet" href="../css/form_konact.css">
+    	
+	
+	<style>
+       
+	
+    </style>
+	
+	
+	
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div >
+                        <img src="../Image/logo.png" height="65" ></i>
+                    </div>
+                    <div class="site-title">
+                        <h1>Электронный офис</h1>
+                        <p>Электронный УМК по учебному предмету</p>
+                    </div>
+                </div>
+                
+                <div class="nav-container">
+                    <button class="mobile-toggle" id="mobileToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item">
+                            <a href="../index.html" class="nav-link">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="documentation.html" class="nav-link">Документация</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link">Разделы ЭУМК <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="teoretic.html" class="nav-link">Теоретический раздел</a></li>
+                                <li><a href="praktic.html" class="nav-link">Практический раздел</a></li>
+                                <li><a href="razdel_kontrol.html" class="nav-link">Раздел контроля</a></li>
+                                <li><a href="vspomogat_razdel.html" class="nav-link">Вспомогательный раздел</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="kontakti.html" class="nav-link active">Контакты</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    
+            
+           <!-->
+            <h2 class="sections-title">Контакты</h2>
+            
+            <hr class="divider-50">
+			
+			<br>
+			
+	<div class="container">
+        
+        
+        <div class="port-outer" align=center>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2448.6721867562737!2d26.08627965174046!3d52.14028432909852!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4727a11233345609%3A0x82686fad1557477a!2z0KPRh9GA0LXQttC00LXQvdC40Y8g0L7QsdGA0LDQt9C-0LLQsNC90LjRjyDCq9Cf0LjQvdGB0LrQuNC5INCz0L7RgdGD0LTQsNGA0YHRgtCy0LXQvdC90YvQuSDQutC-0LvQu9C10LTQtiDRgtC10YXQvdC40LrQuCDQuCDRgtC10YXQvdC-0LvQvtCz0LjQucK7!5e0!3m2!1sru!2sby!4v1721205824003!5m2!1sru!2sby" width="85%" height="340" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+		
+		</div>
+		
+			
+		
+		
+		
+		
+		<div class="content-wrapper" style="margin-left:90px">
+            <section class="form-section">
+                <h2 class="ofice"><i class="fas fa-paper-plane contact"></i> Форма обратной связи</h2>
+                
+                
+                
+                <form id="feedbackForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="firstName" class="required">Имя</label>
+                            <input type="text" id="firstName" name="firstName" placeholder="Введите ваше имя" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName" class="required">Фамилия</label>
+                            <input type="text" id="lastName" name="lastName" placeholder="Введите вашу фамилию" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="required">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+375 (XX) XXX-XX-XX">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="message" class="required">Сообщение</label>
+                        <textarea id="message" name="message" placeholder="Опишите ваш вопрос, предложение или отзыв..." required></textarea>
+                        <p style="margin-top: 8px; color: #666; font-size: 0.95rem;">Вы можете изменить размер поля, перетаскивая нижний правый угол</p>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        <i class="fas fa-paper-plane" style="margin-right: 10px;"></i>Отправить сообщение
+                    </button>
+                    
+                    <div id="successMessage" class="success-message">
+                        <i class="fas fa-check-circle" style="font-size: 1.5rem; margin-right: 10px;"></i>
+                        <span>Ваше сообщение успешно отправлено на адрес kabinet_11_it@mail.ru! Мы ответим вам в ближайшее время.</span>
+                    </div>
+                    
+                    <div id="errorMessage" class="error-message">
+                        <i class="fas fa-exclamation-circle" style="font-size: 1.5rem; margin-right: 10px;"></i>
+                        <span id="errorText">Произошла ошибка при отправке сообщения. Пожалуйста, попробуйте еще раз.</span>
+                    </div>
+                </form>
+            </section>
+            
+            <section class="contacts-section">
+                <h2 class="ofice"><i class="fas fa-address-card contact"></i> Контактная информация</h2>
+                
+                <ul class="contacts-list">
+                    <li class="contact-item">
+                        <div class="contact-icon address-icon">
+                            <i class="fas fa-map-marker-alt contactinf"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Адрес места работы</h3>
+                            <p>г. Пинск, ул. Федотова, 36</p>
+                            <p style="margin-top: 5px; font-size: 0.95rem; color: #666;">УО "Пинский ГКТиТ"</p>
+                        </div>
+                    </li>
+                    
+                    <li class="contact-item">
+                        <div class="contact-icon email-icon">
+                            <i class="fas fa-envelope contactinf"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>E-mail организации</h3>
+                            <p><a href="mailto:pinskvpulp@brest.by">pinskvpulp@brest.by</a></p>
+                        </div>
+                    </li>
+                    
+                    <li class="contact-item">
+                        <div class="contact-icon phone-icon">
+                            <i class="fas fa-phone contactinf"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Телефон</h3>
+                            <p><a href="tel:+375165626430">+375 16 562-64-30</a></p>
+                            <p style="margin-top: 5px; font-size: 0.95rem; color: #666;">Приемная директора</p>
+                        </div>
+                    </li>
+                </ul>
+                
+                
+            </section>
+        </div>
+		
+		
+		
+		
+		
+		
+    </div>
+	
+	
+	
+			
+			
+            
+            
+            
+            <hr class="divider-50">
+       
+    
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>О себе:</h4>
+                    <p><i class="fas fa-user footer-icon"></i>Солоневич Александр Васильевич, преподаватель</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Место работы:</h4>
+                    <p><i class="fas fa-university footer-icon"></i>УО "Пинский ГКтиТ"</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Контактная информация:</h4>
+                    <p><i class="fas fa-envelope footer-icon"></i>E-mail: kabinet_11_it@mail.ru</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Дополнительные ресурсы:</h4>
+                    <a href="http://www.i299776s.beget.tech" target="_blank"><i class="fas fa-globe footer-icon"></i>Сайт разработчика</a>
+                    
+                </div>
+            </div>
+            
+                <div class="footer-divider"></div>
+            <div class="copyright">
+                <p>Copyright &copy; 2026. Все права защищены.</p>
+                <p>Материалы ресурса предназначены для использования в образовательных целях</p>
+            </div>
+        </div>
+    </footer>
+
+     
+	
+</body>
+</html>
