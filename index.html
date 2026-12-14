@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЭУМК "Электронный офис"</title>
+    <script src="script/script_glavn.js" async></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	
+     <link rel="stylesheet" href="css/glavnay.css">
+	
+        
+    
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div >
+                        <img src="Image/logo.png" height="65" ></i>
+                    </div>
+                    <div class="site-title">
+                        <h1>Электронный офис</h1>
+                        <p>Электронный УМК по учебному предмету</p>
+                    </div>
+                </div>
+                
+                <div class="nav-container">
+                    <button class="mobile-toggle" id="mobileToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link active">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="web/documentation.html" class="nav-link">Документация</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link">Разделы ЭУМК <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="web/teoretic.html" class="nav-link">Теоретический раздел</a></li>
+                                <li><a href="web/praktic.html" class="nav-link">Практический раздел</a></li>
+                                <li><a href="web/razdel_kontrol.html" class="nav-link">Раздел контроля</a></li>
+                                <li><a href="web/vspomogat_razdel.html" class="nav-link">Вспомогательный раздел</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="web/kontakti.html" class="nav-link">Контакты</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Основное содержимое -->
+    <main>
+        <div class="container">
+            <!-- Слайдер -->
+            <div class="slider-container">
+                <div class="slider" id="slider">
+                    <div class="slide">
+                        <img src="image/slider_1.jpg?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Электронный офис">
+                        <div class="slide-content">
+                            <h2>Создание профессионально оформленных документов</h2>
+                            							
+							<p>ЭЛЕКТРОННЫЙ УМК ПО УЧЕБНОМУ ПРЕДМЕТУ "ЭЛЕКТРОННЫЙ ОФИС" ПРОФЕССИИ "ОПЕРАТОР ЭЛЕКТРОННО-ВЫЧИСЛИТЕЛЬНЫХ МАШИН (ПЕРСОНАЛЬНЫХ ЭЛЕКТРОННО-ВЫЧИСЛИТЕЛЬНЫХ МАШИН)"</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="image/slider_2.jpg?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Работа в команде">
+                        <div class="slide-content">
+                            <h2>Автоматизация вычислений, анализ и визуализация данных</h2>
+                            <p>ИЗУЧИВ УЧЕБНЫЙ ПРЕДМЕТ "ЭЛЕКТРОННЫЙ ОФИС" ВЫ ОВЛАДЕЕТЕ ПРАКТИЧЕСКИМИ УМЕНИЯМИ И НАВЫКАМИ УВЕРЕННОЙ РАБОТЫ В СРЕДЕ ПРИЛОЖЕНИЙ ПАКЕТА MS OFFICE</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="image/slide_3.png?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Анализ данных">
+                        <div class="slide-content">
+                            <h2>Создание и обслуживание баз данных</h2>
+                            <p>ЗНАНИЯ, УМЕНИЯ И НАВЫКИ, ПРИОБРЕТЕННЫЕ В ХОДЕ ИЗУЧЕНИЯ УЧЕБНОГО ПРЕДМЕТА МОГУТ СЛУЖИТЬ ХОРОШЕЙ ОСНОВОЙ ДЛЯ ВАШЕГО ДАЛЬНЕЙШЕГО ПРОФЕССИОНАЛЬНОГО РАЗВИТИЯ</p>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-btn" id="prevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slider-btn" id="nextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <div class="slider-dots" id="sliderDots">
+                    <!-- Будет сгенерировано JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Аннотация -->
+            <section class="annotation">
+                <h2>Пояснительная записка</h2>
+                <p><font size="+1"><dd style="text-indent:30px; text-align:justify">Электронный учебно-методический комплекс по учебному предмету "<b>Электронный офис</b>" предназначен для учащихся учреждений образования, реализующих образовательные программы профессионально-технического образования, обучающихся по специальности <b>4-02-0713-01 "Обслуживание и ремонт вычислительных машин"</b>.<br> 
+				
+				<dd style="text-indent:30px; text-align:justify">На изучение содержания учебного предмета "<b>Электронный офис</b>" предусмотрено <b>80 </b>учебных часов, из которых <b>78</b> часов составляют практические занятия, направленные на формирование и развитие практических навыков обучающихся.<br>
+				
+				<dd style="text-indent:30px; text-align:justify">В результате изучения учебного предмета "<b>Электронный офис</b>" учащиеся должны:<br>
+				<dd style="text-indent:30px; text-align:justify"><b>знать</b>: технологию работы в операционной системе Windows, состав пакета прикладных программ Microsoft Office; назначение, функции и возможности основных программ, входящих в пакет Microsoft Office; технологию проектирования баз данных, создания электронных презентаций; возможности и принципы обмена данными между приложениями; требования по охране труда, требования по обеспечению пожарной безопасности, санитарно-эпидемиологические требования, а также требования гигиенических нормативов, безопасные методы и приемы работы при выполнении соответствующих работ;<br>
+				
+				<dd style="text-indent:30px; text-align:justify"><b>уметь</b>: создавать, редактировать, форматировать текстовые и табличные документы в соответствии с техническими нормативными правовыми актами; сохранять на машинном носителе, считывать с машинного носителя в оперативную память, выводить документы на печать; заполнять и редактировать базу данных; создавать и выводить на печать объекты базы данных; создавать, редактировать и выводить на печать электронные презентации; вставлять, связывать и внедрять различные объекты при помощи технологий обмена данными; соблюдать требования по охране труда, требования по обеспечению пожарной безопасности, санитарно-эпидемиологические требования, а также требования гигиенических нормативов, безопасные методы и приемы работы при выполнении соответствующих работ; соблюдать экологические нормы и правила при выполнении соответствующих видов работ.
+
+				<br>
+				
+
+				
+				
+				
+				
+				
+				<dd style="text-indent:30px; text-align:justify">ЭУМК также может использоваться широким кругом пользователей для самостоятельного изучения программ, входящих в состав пакета MS Office 2010.<br>
+				<dd style="text-indent:30px; text-align:justify">Основной формой организации образовательного процесса по учебному предмету "<b>Электронный офис</b>" являются практические занятия.<br>
+				<dd style="text-indent:30px; text-align:justify">Предусматривает и включает текущую и промежуточную аттестации по учебному предмету.
+				</font>
+				</p>
+            </section>
+            
+            <!-- Основные разделы -->
+            <h2 class="sections-title">Разделы ЭУМК</h2>
+            
+            <hr class="divider-50">
+            
+            <div class="sections-container">
+                <div class="section-card">
+                    <div class="card-front" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('image/ico_kniga.png?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')">
+                        <div class="section-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3 class="section-title">Теоретический раздел</h3>
+                        <p class="section-subtitle">Наведите курсор для просмотра информации</p>
+                    </div>
+                    <div class="card-back">
+                        <h3 class="section-title">Теоретический раздел</h3>
+                        <p class="section-desc">Теоретический раздел ЭУМК включает в себя теоретические сведения о назначении и функциональных возможностях прикладных программ MS Word, MS Excel, MS Access  и MS PowerPoint, входящих в состав пакета MS Office, их совместной работе.<br>
+						
+						Содержит лекционные материалы, теоретические основы, являющиеся основой для более уверенной и успешной работы в среде программ пакета MS Office</p>
+                    </div>
+                </div>
+                
+                <div class="section-card">
+                    <div class="card-front" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('image/ico_rabota_za_pk.png?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')">
+                        <div class="section-icon">
+                            <i class="fa-solid fa-computer"></i>
+						</div>
+                        <h3 class="section-title">Практический раздел</h3>
+                        <p class="section-subtitle">Наведите курсор для просмотра информации</p>
+                    </div>
+                    <div class="card-back">
+                        <h3 class="section-title">Практический раздел</h3>
+                        <p class="section-desc"> Практический раздел ЭУМК включает в себя практические задания для самостоятельной работы учащихся, примеры решения типовых задач, дополнительные задания повышенной сложности, направленные на формирование, приобретение и совершенствование умений и навыков работы в среде приложений MS Word, MS Excel, MS Access  и MS PowerPoint пакета Microsoft Office</p>
+                    </div>
+                </div>
+                
+                <div class="section-card">
+                    <div class="card-front" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('image/ico_test_kontrol.jpg?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')">
+                        <div class="section-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <h3 class="section-title">Раздел контроля</h3>
+                        <p class="section-subtitle">Наведите курсор для просмотра информации</p>
+                    </div>
+                    <div class="card-back">
+                        <h3 class="section-title">Раздел контроля</h3>
+                        <p class="section-desc">Раздел контроля ЭУМК включает в себя задания тестовых заданий и кроссворда, проводимых в режиме online или offline, задания обязательной контрольной работы, перечень экзаменационных теоретических вопросов и практических заданий для проверки теоретических знаний и практических умений с целью выявления уровня усвоения учащимися учебного материала и своевременной коррекции знаний и умений учащихся</p>
+                    </div>
+                </div>
+				
+				
+				<div class="section-card">
+                    <div class="card-front" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('image/ico_vspom.png?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')">
+                        <div class="section-icon">
+						    <i class="fa-solid fa-folder-open"></i>
+                        </div>
+						
+                        <h3 class="section-title">Вспомогательный раздел</h3>
+                        <p class="section-subtitle">Наведите курсор для просмотра информации</p>
+                    </div>
+                    <div class="card-back">
+                        <h3 class="section-title">Вспомогательный раздел</h3>
+                        <p class="section-desc">Вспомогательный раздел содержит элементы учебно-программной и учебно-планирующей документации образовательной программы профессионально-технического образования</p>
+                    </div>
+                </div>
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+            </div>
+            
+            <hr class="divider-50">
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>О себе:</h4>
+                    <p><i class="fas fa-user footer-icon"></i>Солоневич Александр Васильевич, преподаватель</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Место работы:</h4>
+                    <p><i class="fas fa-university footer-icon"></i>УО "Пинский ГКтиТ"</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Контактная информация:</h4>
+                    <p><i class="fas fa-envelope footer-icon"></i>E-mail: kabinet_11_it@mail.ru</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Дополнительные ресурсы:</h4>
+                    <a href="http://www.i299776s.beget.tech" target="_blank"><i class="fas fa-globe footer-icon"></i>Сайт разработчика</a>
+                    
+                </div>
+            </div>
+            
+                <div class="footer-divider"></div>
+            <div class="copyright">
+                <p>Copyright &copy; 2026. Все права защищены.</p>
+                <p>Материалы ресурса предназначены для использования в образовательных целях</p>
+            </div>
+        </div>
+    </footer>
+
+     
+	
+</body>
+</html>
